@@ -1,0 +1,258 @@
+/* Reset y variables */
+:root {
+    --primary-color: #1a3a5c; /* Azul marino */
+    --secondary-color: #b8d8e8; /* Azul celeste suave */
+    --text-color: #ffffff;
+    --light-color: #0a1475;
+    --dark-color: #0a2437;
+    --accent-color: #f6b9b1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Questrial', sans-serif;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-top: 20px;
+}
+
+.title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: var(--light-color);
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--light-color);
+    opacity: 0.9;
+}
+
+
+.play-button {
+    background: var(--accent-color);
+    color: var(--dark-color);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.play-button:hover {
+    background: #f39f7f;
+    transform: translateY(-2px);
+}
+
+/* Mensaje */
+.message {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* Cuenta regresiva */
+.countdown-section {
+    text-align: center;
+    margin: 40px 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.countdown-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: var(--light-color);
+    margin-bottom: 20px;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.countdown-item {
+    /* background: var(--light-color); */
+    /* color: var(--primary-color); */
+    background-color: rgba(15, 65, 131, 0.432);
+    padding: 15px 10px;
+    border-radius: 8px;
+    min-width: 80px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.countdown-item span {
+    font-size: 2rem;
+    font-weight: bold;
+    display: block;
+}
+
+.countdown-item small {
+    font-size: 0.9rem;
+    color: var(--dark-color);
+}
+
+/* Ubicaciones */
+.locations {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.location {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: var(--light-color);
+}
+
+.location h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: var(--accent-color);
+}
+
+.location p {
+    margin-bottom: 10px;
+}
+
+.map-button {
+    display: inline-block;
+    background: var(--accent-color);
+    color: var(--dark-color);
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.time {
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+/* Código de vestimenta */
+.dress-code {
+    text-align: center;
+    margin: 40px 0;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.dress-code h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: var(--light-color);
+    margin-bottom: 10px;
+}
+
+.formal {
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+/* Confirmación */
+.confirmation {
+    text-align: center;
+    margin: 40px 0;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.confirmation h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: var(--light-color);
+    margin-bottom: 10px;
+}
+
+.confirm-button {
+    display: inline-block;
+    background: var(--accent-color);
+    color: var(--dark-color);
+    padding: 12px 24px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+.confirm-button:hover {
+    background: #f39f7f;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: var(--light-color);
+    font-size: 0.9rem;
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+.social-links a {
+    color: var(--light-color);
+    font-size: 1.5rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2.2rem;
+    }
+
+    .countdown-container {
+        gap: 10px;
+    }
+
+    .countdown-item {
+        min-width: 60px;
+        padding: 10px 5px;
+    }
+
+    .countdown-item span {
+        font-size: 1.5rem;
+    }
+}
